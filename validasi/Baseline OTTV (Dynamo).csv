@@ -1,0 +1,7 @@
+﻿Hasil Dynamo,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+Orientasi,Jenis Kaca,Ao (m²),Aw (m²),Af (m²),WWR (%),α,Uw,Uf,TDEk (K),SC Glass,SC Eff,SC Total,SF,ΔT,① Konduksi Dinding (W/m²),② Konduksi Kaca (W/m²),③ Radiasi Matahari (W/m²),OTTV (W/m²),Status
+Barat,Indoflot Clear Float 8mm,116.8,29.2,87.6,75,0.5,2.54,5.7,15,0.93,0.927,0.862,195,5,4.76,21.38,126.07,152.18,❌
+Timur,Indoflot Clear Float 8mm,116.8,29.2,87.6,75,0.5,2.54,5.7,15,0.93,0.927,0.862,177,5,4.76,21.38,114.43,140.55,❌
+Utara,Indoflot Clear Float 8mm,194.8,48.7,146.1,75,0.5,2.54,5.7,15,0.93,0.938,0.872,122,5,4.76,21.38,79.79,105.95,❌
+Selatan,Indoflot Clear Float 8mm,194.8,48.7,146.1,75,0.5,2.54,5.7,15,0.93,0.938,0.872,138,5,4.76,21.38,90.25,116.41,❌
